@@ -3,6 +3,7 @@ app.py
 Routing entry point: login gate, then dispatch by role.
 Each real page lives in ui/pages/ -- this file only wires them together.
 """
+import utils.session
 import streamlit as st
 
 from ui.theme import apply_theme, render_theme_toggle
